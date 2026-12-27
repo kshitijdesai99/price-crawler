@@ -1,12 +1,14 @@
 # Comparing product prices
 
-I built a Python prototype that turns Amazon India search results into a table of product names and prices.
+I built a Python prototype to extract product names and prices from Amazon India search results. The saved run returned 24 names and 48 prices.
 
 [View the project on my website](https://www.kshitijdesai.com/projects/price-crawler)
 
-## How it works
+## Approach
 
-I gave AutoScraper a sample listing for a kilogram of sugar and its price. It used the page structure to find similar entries. The notebook pairs names and prices by position, so a layout change can produce incorrect matches.
+I gave AutoScraper a one-kilogram sugar listing priced at ₹44 as an example. It used the page structure to find similar product names and prices.
+
+I paired the two lists by position and saved 24 rows in a pandas DataFrame. With twice as many prices as names, the table needs a check against each product listing before it can support price comparisons.
 
 ## Run on Kaggle
 
